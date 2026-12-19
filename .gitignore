@@ -1,1 +1,12 @@
-TMDB_movie_dataset_v11.csv
+# Dataset mentah (±637 MB) — unduh dari Kaggle, lihat README.md
+02_Dataset/Dataset_Mentah/TMDB_movie_dataset_v11.csv
+
+# Arsip draf UAS lama (path belum diperbarui; disimpan lokal saja)
+06_Arsip/
+
+# File kunci sementara Microsoft Office
+~$*
+
+# File sementara Python/Jupyter
+__pycache__/
+.ipynb_checkpoints/
