@@ -1,0 +1,8 @@
+﻿kolom,n_kategori_dipakai,n_film,eta2
+original_language (m=20 + lainnya),29,11573,0.092
+bulan_rilis (tanggal terisi saja),12,11280,0.0169
+hari_rilis (tanggal terisi saja),7,11280,0.0362
+"era rilis (7 kelompok, tanggal terisi saja)",7,11280,0.028
+genre utama (token pertama; genre terisi saja),19,11231,0.0748
+negara_AS (ya/tidak),2,11573,0.1427
+bahasa_en (ya/tidak),2,11573,0.045

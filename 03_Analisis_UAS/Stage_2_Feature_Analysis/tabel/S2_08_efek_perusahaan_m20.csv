@@ -1,0 +1,162 @@
+﻿kolom,kategori,n_film,pct_film,mean_log_dengan,mean_log_tanpa,selisih,r_pointbiserial
+production_companies,Warner Bros. Pictures,519,4.4846,17.2671,14.7634,2.5037,0.1702
+production_companies,Universal Pictures,471,4.0698,17.4595,14.7661,2.6934,0.1748
+production_companies,Columbia Pictures,376,3.2489,17.4156,14.7904,2.6252,0.1528
+production_companies,Paramount,372,3.2144,17.4099,14.7915,2.6184,0.1517
+production_companies,20th Century Fox,371,3.2057,17.3537,14.7936,2.5601,0.1481
+production_companies,Metro-Goldwyn-Mayer,296,2.5577,16.0267,14.8455,1.1812,0.0612
+production_companies,Canal+,208,1.7973,15.4838,14.8646,0.6192,0.027
+production_companies,New Line Cinema,186,1.6072,17.4484,14.8337,2.6147,0.108
+production_companies,Walt Disney Pictures,155,1.3393,18.4856,14.8267,3.6589,0.1381
+production_companies,Touchstone Pictures,147,1.2702,17.5983,14.8407,2.7576,0.1014
+production_companies,Lionsgate,136,1.1751,16.6775,14.8543,1.8232,0.0645
+production_companies,United Artists,133,1.1492,16.1475,14.8609,1.2866,0.045
+production_companies,Miramax,131,1.1319,16.3169,14.8592,1.4577,0.0506
+production_companies,StudioCanal,125,1.0801,16.2295,14.8609,1.3685,0.0465
+production_companies,Film4 Productions,119,1.0283,15.1819,14.8725,0.3094,0.0102
+production_companies,Focus Features,113,0.9764,16.6825,14.8579,1.8246,0.0589
+production_companies,TriStar Pictures,111,0.9591,16.6778,14.8582,1.8196,0.0582
+production_companies,TOHO,95,0.8209,16.0644,14.8659,1.1985,0.0355
+production_companies,Summit Entertainment,92,0.795,17.4281,14.8552,2.5729,0.075
+production_companies,Relativity Media,87,0.7517,17.9015,14.8528,3.0487,0.0865
+production_companies,DreamWorks Pictures,80,0.6913,18.2966,14.8519,3.4447,0.0937
+production_companies,France 2 Cinéma,77,0.6653,15.3824,14.8723,0.5101,0.0136
+production_companies,Working Title Films,74,0.6394,17.0022,14.862,2.1402,0.056
+production_companies,Regency Enterprises,74,0.6394,17.5751,14.8583,2.7168,0.0711
+production_companies,BBC Film,71,0.6135,15.5389,14.8716,0.6673,0.0171
+production_companies,Village Roadshow Pictures,69,0.5962,18.1992,14.8558,3.3434,0.0845
+production_companies,Fox Searchlight Pictures,66,0.5703,16.6151,14.8657,1.7494,0.0433
+production_companies,ARTE France Cinéma,66,0.5703,13.5706,14.8832,-1.3126,-0.0325
+production_companies,CNC,66,0.5703,14.3952,14.8785,-0.4832,-0.0119
+production_companies,Orion Pictures,64,0.553,16.1423,14.8687,1.2737,0.031
+production_companies,Constantin Film,64,0.553,16.3599,14.8674,1.4925,0.0363
+production_companies,Amblin Entertainment,60,0.5184,18.6382,14.8561,3.7821,0.0892
+production_companies,Dimension Films,59,0.5098,16.388,14.8679,1.52,0.0356
+production_companies,Ciné+,58,0.5012,15.5175,14.8725,0.6451,0.015
+production_companies,Ingenious Media,58,0.5012,16.4165,14.8679,1.5486,0.0359
+production_companies,Screen Gems,56,0.4839,17.521,14.8628,2.6581,0.0606
+production_companies,Imagine Entertainment,56,0.4839,17.7001,14.862,2.8381,0.0647
+production_companies,TF1 Films Production,55,0.4752,16.5999,14.8675,1.7325,0.0391
+production_companies,Dune Entertainment,53,0.458,18.5351,14.8589,3.6763,0.0815
+production_companies,CJ Entertainment,51,0.4407,16.0357,14.8706,1.1651,0.0253
+production_companies,PolyGram Filmed Entertainment,51,0.4407,16.08,14.8704,1.2096,0.0263
+production_companies,Sony Pictures,50,0.432,17.352,14.865,2.487,0.0536
+production_companies,France 3 Cinéma,49,0.4234,15.3186,14.8738,0.4448,0.0095
+production_companies,Toei Company,48,0.4148,16.1742,14.8703,1.3039,0.0275
+production_companies,Blumhouse Productions,48,0.4148,16.7124,14.868,1.8443,0.0389
+production_companies,Film i Väst,48,0.4148,14.8918,14.8756,0.0162,0.0003
+production_companies,Millennium Media,47,0.4061,15.3547,14.8737,0.481,0.01
+production_companies,Wild Bunch,47,0.4061,14.5222,14.8771,-0.3549,-0.0074
+production_companies,Pathé,47,0.4061,15.8264,14.8718,0.9546,0.0199
+production_companies,TSG Entertainment,46,0.3975,18.1812,14.8625,3.3187,0.0686
+production_companies,TVE,46,0.3975,14.4395,14.8774,-0.4379,-0.009
+production_companies,Hollywood Pictures,45,0.3888,16.6488,14.8688,1.78,0.0364
+production_companies,Fox 2000 Pictures,45,0.3888,17.9838,14.8636,3.1202,0.0638
+production_companies,The Weinstein Company,45,0.3888,16.9783,14.8675,2.1108,0.0431
+production_companies,Gaumont,44,0.3802,15.4,14.8737,0.5263,0.0106
+production_companies,dentsu,44,0.3802,17.8477,14.8644,2.9833,0.0603
+production_companies,Scott Rudin Productions,43,0.3716,17.8711,14.8645,3.0066,0.0601
+production_companies,Cannon Group,43,0.3716,15.3735,14.8738,0.4997,0.01
+production_companies,Téléfilm Canada,43,0.3716,13.9605,14.8791,-0.9186,-0.0184
+production_companies,RAI,43,0.3716,13.6456,14.8803,-1.2347,-0.0247
+production_companies,New Regency Pictures,42,0.3629,17.4971,14.8661,2.6309,0.052
+production_companies,Atresmedia,42,0.3629,15.0518,14.8751,0.1767,0.0035
+production_companies,FilmNation Entertainment,41,0.3543,16.5457,14.8698,1.6759,0.0327
+production_companies,Mandate International,41,0.3543,16.6266,14.8695,1.7571,0.0343
+production_companies,ZDF,41,0.3543,13.647,14.8801,-1.2331,-0.0241
+production_companies,Participant,41,0.3543,15.9917,14.8717,1.12,0.0219
+production_companies,Morgan Creek,40,0.3456,16.7572,14.8692,1.8881,0.0364
+production_companies,Canal+ España,40,0.3456,14.7549,14.8761,-0.1212,-0.0023
+production_companies,EuropaCorp,40,0.3456,17.1117,14.8679,2.2437,0.0432
+production_companies,Scott Free Productions,39,0.337,17.3488,14.8673,2.4814,0.0472
+production_companies,Malpaso Productions,37,0.3197,17.5374,14.8672,2.6702,0.0495
+production_companies,Castle Rock Entertainment,37,0.3197,16.3995,14.8708,1.5287,0.0283
+production_companies,Lakeshore Entertainment,37,0.3197,16.8055,14.8695,1.936,0.0359
+production_companies,ARTE,36,0.3111,13.8834,14.8788,-0.9954,-0.0182
+production_companies,RKO Radio Pictures,36,0.3111,14.6013,14.8766,-0.2753,-0.005
+production_companies,UK Film Council,36,0.3111,16.2871,14.8713,1.4158,0.0259
+production_companies,Legendary Pictures,35,0.3024,18.9558,14.8633,4.0925,0.0738
+production_companies,Reliance Entertainment,35,0.3024,16.9184,14.8695,2.0489,0.0369
+production_companies,RAI Cinema,34,0.2938,13.8156,14.8788,-1.0633,-0.0189
+production_companies,Walt Disney Productions,34,0.2938,17.308,14.8685,2.4394,0.0434
+production_companies,Silver Pictures,34,0.2938,17.8201,14.867,2.9531,0.0525
+production_companies,Eurimages,34,0.2938,14.2942,14.8774,-0.5832,-0.0104
+production_companies,Original Film,34,0.2938,18.6134,14.8647,3.7487,0.0666
+production_companies,Medusa Film,33,0.2851,15.1303,14.875,0.2553,0.0045
+production_companies,uMedia,33,0.2851,14.8007,14.8759,-0.0752,-0.0013
+production_companies,Toei Animation,33,0.2851,16.4222,14.8713,1.551,0.0272
+production_companies,DreamWorks Animation,33,0.2851,19.5124,14.8624,4.65,0.0814
+production_companies,Davis Entertainment,33,0.2851,17.8611,14.8672,2.9939,0.0524
+production_companies,Lions Gate Films,33,0.2851,15.4981,14.8739,0.6242,0.0109
+production_companies,France Télévisions,33,0.2851,14.9835,14.8754,0.1081,0.0019
+production_companies,MiC,33,0.2851,13.1381,14.8807,-1.7426,-0.0305
+production_companies,Stage 6 Films,33,0.2851,16.0233,14.8724,1.1509,0.0202
+production_companies,Screen Australia,31,0.2679,15.1602,14.8749,0.2853,0.0048
+production_companies,ICAA,31,0.2679,14.9658,14.8755,0.0903,0.0015
+production_companies,Golan-Globus Productions,31,0.2679,15.4887,14.874,0.6147,0.0104
+production_companies,China Film Group Corporation,30,0.2592,18.2139,14.867,3.3469,0.0559
+production_companies,INCAA,30,0.2592,12.2678,14.8825,-2.6146,-0.0437
+production_companies,Revolution Studios,30,0.2592,17.8632,14.8679,2.9953,0.05
+production_companies,American Zoetrope,29,0.2506,16.4398,14.8718,1.568,0.0257
+production_companies,M6 Films,29,0.2506,16.6283,14.8713,1.757,0.0288
+production_companies,STX Films,29,0.2506,16.7648,14.871,1.8939,0.0311
+production_companies,Central Partnership,29,0.2506,14.4731,14.8767,-0.4036,-0.0066
+production_companies,UTV Motion Pictures,29,0.2506,15.7553,14.8735,0.8819,0.0145
+production_companies,SVT,29,0.2506,14.5089,14.8766,-0.3677,-0.006
+production_companies,SCOPE Pictures,29,0.2506,15.5532,14.874,0.6792,0.0112
+production_companies,Epsilon Motion Pictures,29,0.2506,17.2344,14.8698,2.3646,0.0388
+production_companies,Sony Pictures Classics,28,0.2419,16.538,14.8717,1.6663,0.0269
+production_companies,Entertainment One,28,0.2419,15.8871,14.8732,1.0139,0.0164
+production_companies,Spyglass Entertainment,28,0.2419,18.153,14.8677,3.2852,0.053
+production_companies,Pixar,27,0.2333,18.8524,14.8664,3.986,0.0632
+production_companies,Bron Studios,27,0.2333,16.0277,14.873,1.1547,0.0183
+production_companies,BFI,27,0.2333,14.1741,14.8773,-0.7033,-0.0111
+production_companies,Studio Babelsberg,27,0.2333,17.5278,14.8695,2.6583,0.0421
+production_companies,EFO Films,27,0.2333,14.4577,14.8767,-0.419,-0.0066
+production_companies,Perfect World Pictures,26,0.2247,18.2316,14.8681,3.3635,0.0523
+production_companies,CinéCinéma,26,0.2247,15.8429,14.8735,0.9694,0.0151
+production_companies,HanWay Films,26,0.2247,15.2271,14.8749,0.3522,0.0055
+production_companies,di Bonaventura Pictures,25,0.216,18.5309,14.8678,3.6631,0.0559
+production_companies,Why Not Productions,25,0.216,14.8349,14.8758,-0.0409,-0.0006
+production_companies,Fuji Television Network,25,0.216,17.2718,14.8705,2.4013,0.0366
+production_companies,Plan B Entertainment,24,0.2074,17.0174,14.8712,2.1462,0.0321
+production_companies,Fís Éireann/Screen Ireland,24,0.2074,14.0313,14.8775,-0.8462,-0.0126
+production_companies,Nickelodeon Movies,24,0.2074,18.2259,14.8687,3.3572,0.0502
+production_companies,Alcon Entertainment,24,0.2074,17.5003,14.8702,2.6301,0.0393
+production_companies,Regione Lazio,23,0.1987,13.006,14.8794,-1.8734,-0.0274
+production_companies,Yash Raj Films,23,0.1987,16.4477,14.8726,1.5752,0.023
+production_companies,Orange Sky Golden Harvest,23,0.1987,15.5651,14.8743,0.6908,0.0101
+production_companies,Vertigo Entertainment,23,0.1987,17.8736,14.8697,3.0039,0.0439
+production_companies,RatPac Entertainment,23,0.1987,18.6205,14.8682,3.7522,0.0549
+production_companies,Huayi Brothers Pictures,23,0.1987,17.7045,14.8701,2.8345,0.0415
+production_companies,IM Global,23,0.1987,15.7318,14.874,0.8578,0.0125
+production_companies,Walden Media,23,0.1987,18.2982,14.8689,3.4293,0.0502
+production_companies,Svenska Filminstitutet,23,0.1987,14.294,14.8769,-0.5828,-0.0085
+production_companies,CTB Film Company,23,0.1987,14.4853,14.8765,-0.3912,-0.0057
+production_companies,Phoenix Pictures,23,0.1987,17.0592,14.8713,2.1878,0.032
+production_companies,Davis Films,23,0.1987,16.8423,14.8718,1.9705,0.0288
+production_companies,Jerry Bruckheimer Films,22,0.1901,19.1855,14.8675,4.318,0.0618
+production_companies,New World Pictures,22,0.1901,15.1825,14.8751,0.3074,0.0044
+production_companies,Head Gear Films,22,0.1901,13.4402,14.8784,-1.4383,-0.0206
+production_companies,KADOKAWA,22,0.1901,16.1818,14.8732,1.3086,0.0187
+production_companies,Anonymous Content,22,0.1901,15.1576,14.8752,0.2825,0.004
+production_companies,Marvel Studios,22,0.1901,20.5471,14.8649,5.6822,0.0813
+production_companies,Happy Madison Productions,22,0.1901,18.2573,14.8693,3.3881,0.0485
+production_companies,Franchise Pictures,21,0.1815,15.7986,14.874,0.9245,0.0129
+production_companies,Killer Films,21,0.1815,13.4139,14.8784,-1.4644,-0.0205
+production_companies,Telecinco Cinema,21,0.1815,15.9144,14.8738,1.0406,0.0145
+production_companies,Carolco Pictures,21,0.1815,17.0462,14.8718,2.1744,0.0304
+production_companies,Fine Line Features,21,0.1815,15.1043,14.8753,0.229,0.0032
+production_companies,Heyday Films,20,0.1728,18.7839,14.8689,3.9149,0.0534
+production_companies,DC Comics,20,0.1728,17.6204,14.8709,2.7494,0.0375
+production_companies,Lucasfilm Ltd.,20,0.1728,19.2968,14.868,4.4287,0.0604
+production_companies,Voltage Pictures,20,0.1728,14.3235,14.8767,-0.5532,-0.0075
+production_companies,Eon Productions,20,0.1728,18.6053,14.8692,3.7361,0.051
+production_companies,Nippon Television Network Corporation,20,0.1728,17.0088,14.872,2.1368,0.0291
+production_companies,Rogue Pictures,20,0.1728,17.2282,14.8716,2.3566,0.0321
+production_companies,Automatik Entertainment,20,0.1728,14.2097,14.8768,-0.6672,-0.0091
+production_companies,Intermedia Films,20,0.1728,16.4204,14.873,1.5473,0.0211
+production_companies,Nu Image,20,0.1728,15.5015,14.8746,0.6269,0.0086
+production_companies,Interscope Communications,20,0.1728,16.983,14.872,2.111,0.0288
+production_companies,MTV Films,20,0.1728,17.1789,14.8717,2.3072,0.0315
+production_companies,ARD,20,0.1728,14.0285,14.8772,-0.8487,-0.0116

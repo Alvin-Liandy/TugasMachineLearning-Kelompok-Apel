@@ -1,0 +1,9 @@
+﻿fitur_a,fitur_b,spearman
+log_frek_perusahaan_maks,log_frek_perusahaan_rata2,0.974
+negara_AS,bahasa_en,0.752
+n_keywords,keywords_hilang,-0.673
+companies_hilang,countries_hilang,0.614
+log_budget,log_frek_perusahaan_maks,0.555
+n_production_countries,n_production_companies,0.528
+n_production_countries,countries_hilang,-0.514
+log_budget,n_production_companies,0.5

@@ -1,0 +1,37 @@
+﻿pengelompokan,kelompok,n,mean_residual,RMSE_log_kelompok
+tanggal_hilang,tanggal hilang,293,0.2991,2.5094
+tanggal_hilang,tanggal terisi,11280,0.0708,1.8536
+era,1980an,996,0.2289,1.6562
+era,1990an,1483,-0.0541,1.7704
+era,2000an,2618,0.0939,1.7573
+era,2010–14,1902,0.0643,1.9665
+era,2015–18,1800,0.0773,1.9423
+era,nan,293,0.2991,2.5094
+era,≤1979,1058,0.0827,1.7264
+era,≥2019,1423,0.0392,2.0522
+kuintil log_budget (terisi),Q1,1486,0.2821,1.8629
+kuintil log_budget (terisi),Q2,1600,0.0318,1.8773
+kuintil log_budget (terisi),Q3,1408,-0.137,1.711
+kuintil log_budget (terisi),Q4,1443,-0.1648,1.5569
+kuintil log_budget (terisi),Q5,1485,0.2717,1.2531
+kuintil log_budget (terisi),budget hilang,4151,0.1067,2.187
+kelompok prediksi K1,P1 terendah,2315,0.0483,2.183
+kelompok prediksi K1,P2,2314,0.2553,2.1485
+kelompok prediksi K1,P3,2315,0.1756,1.9311
+kelompok prediksi K1,P4,2314,-0.0108,1.6639
+kelompok prediksi K1,P5 tertinggi,2315,-0.0857,1.2894
+runtime,121–180,2149,0.2707,1.6311
+runtime,181–300,91,-0.5674,2.2113
+runtime,61–90,2173,-0.1653,1.9962
+runtime,91–120,6388,0.0937,1.8225
+runtime,>300,10,-4.8497,5.7517
+runtime,runtime hilang,396,0.1024,2.0316
+runtime,≤60,366,0.34,2.6639
+hari_rilis,Jumat,4692,0.048,1.8153
+hari_rilis,Kamis,2362,0.1645,1.8846
+hari_rilis,Minggu,461,-0.1226,1.9668
+hari_rilis,Rabu,1941,0.2237,1.7589
+hari_rilis,Sabtu,765,-0.1544,1.9854
+hari_rilis,Selasa,624,0.064,1.942
+hari_rilis,Senin,435,-0.2638,2.0056
+hari_rilis,tanggal hilang,293,0.2991,2.5094

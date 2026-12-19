@@ -1,0 +1,9 @@
+﻿penanda,terkodekan_di_K1,n_hilang,cohen_d
+budget_hilang,Ya (indikator eksplisit K1),4151,-0.7599487660498382
+runtime_hilang,Ya (indikator eksplisit K1),396,-1.2528634517656483
+genres_hilang,"Ya, implisit: semua kolom multi-hot genre = 0",342,-1.4691765259481826
+countries_hilang,"Ya, implisit: semua kolom multi-hot negara dan 'lainnya' = 0",688,-1.385161810411673
+companies_hilang,"Ya, implisit: multi-hot = 0 dan jumlah perusahaan = 0",899,-1.2001066340058342
+tanggal_hilang,"TIDAK: tahun diimputasi median dan bulan diimputasi modus, sehingga film tanpa tanggal tak terbedakan",293,-1.548026154593931
+spoken_hilang,Tidak (kolom tidak dipakai),465,-1.5770660053781118
+keywords_hilang,Tidak (kolom tidak dipakai),2122,-0.9443020793037461

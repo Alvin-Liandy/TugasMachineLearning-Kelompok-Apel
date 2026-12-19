@@ -1,0 +1,14 @@
+{
+  "input_md5_D8": "462a58f064d11aec6a2d1d8d13000013",
+  "input_md5_D5": "3c07d8de769a031bc4acf73479cc8a39",
+  "n_latih": 11573,
+  "sidik_fold": "1bac0656a35788e9c66a1ea2e914bf49",
+  "target_mean_log": 14.875696005772552,
+  "target_sd_log": 3.0452172730850227,
+  "target_skew_log": -0.5126016173349373,
+  "target_skew_usd": 7.399097265258621,
+  "target_pct_revenue_lt_1000": 0.0,
+  "B0_RMSE_log_cv_cek": "3.0451 ± 0.0096",
+  "K1_RMSE_log_cv_ulang": "1.8729 ± 0.0280",
+  "K1_mean_residual_oof": 0.07655690657245193
+}

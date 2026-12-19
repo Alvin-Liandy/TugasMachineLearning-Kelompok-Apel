@@ -1,0 +1,13 @@
+﻿kolom_D8,tipe,status_UTS,tersedia_pra_rilis,pct_hilang_latih,n_unik_latih
+budget_bersih,numerik,F0 (log1p),Ya,35.867968547481205,1374
+runtime_bersih,numerik,F0,Ya,3.4217575390996284,234
+release_date_bersih,tanggal,"F0 (tahun, bulan)",Ya,2.5317549468590683,6633
+adult,biner,F0,Ya,0.0,2
+original_language,kategori tunggal,F0 (one-hot m=20 + lainnya),Ya,0.0,78
+genres_bersih,multi-nilai,F0 (multi-hot),Ya,2.9551542383133156,19
+production_countries_bersih,multi-nilai,F0 (multi-hot m=20 + lainnya),Ya,5.944871684092283,132
+token_perusahaan,multi-nilai,F0 multi-hot + K1 frekuensi,Ya,7.76808087790547,12184
+spoken_languages_bersih,multi-nilai,Tidak (uji sensitivitas UTS),Ya,4.017972867882139,124
+keywords_bersih,multi-nilai,Tidak (risiko kebocoran),Tidak pasti,18.335781560528815,15238
+flag_* (6 kolom),biner,Tidak (penanda kualitas data),-,0.0,2
+"id, imdb_id, title",identitas,Tidak,-,0.0,11573

@@ -1,0 +1,15 @@
+﻿fitur,n,spearman_residual,di_K1
+n_keywords,11573,0.1072,False
+runtime_bersih,11177,0.0739,True
+n_spoken_languages,11573,0.0524,False
+keywords_hilang,11573,-0.0466,False
+prediksi_K1,11573,-0.0443,True
+hari_rilis,11280,-0.0387,False
+spoken_hilang,11573,-0.0351,False
+negara_AS,11573,-0.028,False
+tahun_rilis,11280,0.0219,True
+log_budget,7422,0.0128,True
+n_genres,11573,0.0052,False
+tanggal_hilang,11573,0.004,False
+n_production_companies,11573,0.0021,True
+n_production_countries,11573,-0.0005,False
