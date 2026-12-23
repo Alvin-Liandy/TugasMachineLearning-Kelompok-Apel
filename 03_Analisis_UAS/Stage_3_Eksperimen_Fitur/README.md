@@ -22,3 +22,4 @@ Urutan menjalankan, dari folder ini:
 - L1, L2, L3, dan L5 memakai hyperparameter hasil tuning fold yang sama, tanpa tuning ulang. L4 dituning ulang pada film sampai 2014.
 - Cadangan LightGBM satu seed tidak dipakai: proyeksi waktu seleksi 4,6 menit.
 - Set validasi dipakai pada 23 Desember 2026. Ini tahap pemakaian ketiga, setelah Rebuild E.3f dan E.4f.
+- `04_Laporan_UAS/Notebook_Eksperimen_Milestone3.ipynb` melatih ulang semua konfigurasi, seleksi, tuning, dan model akhir, lalu mencocokkannya dengan CSV di folder ini. Notebook itu juga menulis `skor_model_utama_per_fold.csv` (Tabel C.1 laporan).

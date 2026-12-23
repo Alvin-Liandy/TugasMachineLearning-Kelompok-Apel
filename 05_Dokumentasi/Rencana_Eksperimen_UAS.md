@@ -1,6 +1,6 @@
 # Rencana Eksperimen dan Revisi Laporan UAS — Kelompok Apel
 
-Disusun 23 Desember 2026. Status: **disetujui dan dikunci 23 Desember 2026; eksperimen belum dijalankan.** Konfigurasi terkunci: `03_Analisis_UAS/Stage_3_Eksperimen_Fitur/konfigurasi_eksperimen.json`. Tidak ada model yang dilatih untuk dokumen ini.
+Disusun 23 Desember 2026. Status: **disetujui dan dikunci 23 Desember 2026; saat itu eksperimen belum dijalankan.** Tahap 2–10 dan 12 selesai pada 23 Desember 2026; set uji (tahap 11) belum dibuka. Konfigurasi terkunci: `03_Analisis_UAS/Stage_3_Eksperimen_Fitur/konfigurasi_eksperimen.json`. Tidak ada model yang dilatih untuk dokumen ini.
 
 **Label bukti**
 - **[Bukti]**: angka atau kode yang tersimpan di proyek.

@@ -12,3 +12,9 @@
 - Path di kedua notebook UTS, notebook Milestone 3, dan `stage2_feature_analysis.py` disesuaikan. Output tersimpan notebook belum dijalankan ulang, sehingga teks output lama masih dapat menyebut `data_antara/`.
 - `README.md` dipindahkan ke akar repository agar tampil di GitHub.
 - `06_Arsip/` dikecualikan lewat `.gitignore`; arsip draf lama hanya disimpan lokal.
+
+## 2026-12-23 — Eksperimen fitur dan laporan UAS
+- `03_Analisis_UAS/Stage_3_Eksperimen_Fitur/` ditambahkan. Rancangan dikunci (commit `1096741`) sebelum hasil ada.
+- Laporan Bab 5–12 ditulis (PDF `ver2`), lalu diperbaiki setelah pemeriksaan (PDF `ver3`).
+- `Notebook_Eksperimen_Milestone3.ipynb` kini melatih ulang semua konfigurasi dan tuning, dan menampilkan uji leakage serta skor per fold.
+- `Notebook_Milestone3_Apel.ipynb` dijalankan ulang dari awal; outputnya sama dengan sebelumnya.
