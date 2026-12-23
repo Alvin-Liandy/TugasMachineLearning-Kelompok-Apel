@@ -1,0 +1,66 @@
+{
+  "finalis": {
+    "n_unit": 13,
+    "n_kolom": 323,
+    "RMSE_log_latih": 1.508593580967026,
+    "RMSE_log": 1.67556147271669,
+    "MAE_log": 1.2590013665403321,
+    "R2_log": 0.6976749741123107,
+    "MedAE_USD": 3442308.819508462,
+    "n_prediksi_di_atas_maks": 0,
+    "RMSE_log_bootstrap95": [
+      1.6158211784736611,
+      1.735839461302165
+    ]
+  },
+  "LR_K1": {
+    "n_unit": 14,
+    "n_kolom": 324,
+    "RMSE_log_latih": 1.8089184353364531,
+    "RMSE_log": 1.8303838246481805,
+    "MAE_log": 1.4113827489283703,
+    "R2_log": 0.6392239448072069,
+    "MedAE_USD": 3858618.3599771042,
+    "n_prediksi_di_atas_maks": 2,
+    "RMSE_log_bootstrap95": [
+      1.7683320696300284,
+      1.8903853494387832
+    ]
+  },
+  "B0": {
+    "n_unit": 0,
+    "n_kolom": 0,
+    "RMSE_log_latih": 3.0484891114197756,
+    "RMSE_log": 3.0473611642972847,
+    "MAE_log": 2.4796360919490548,
+    "R2_log": -2.819104692797225e-06,
+    "MedAE_USD": 2872293.5355725423,
+    "n_prediksi_di_atas_maks": 0,
+    "RMSE_log_bootstrap95": [
+      2.968775396445291,
+      3.122551817804456
+    ]
+  },
+  "selisih": {
+    "finalis - LR_K1": {
+      "RMSE_log": -0.1548223519314904,
+      "bootstrap95": [
+        -0.1868947690088623,
+        -0.12406815640635192
+      ]
+    },
+    "finalis - B0": {
+      "RMSE_log": -1.3717996915805946,
+      "bootstrap95": [
+        -1.4568318588246316,
+        -1.290312448092223
+      ]
+    }
+  },
+  "finalis_lebih_baik_dari_K1": true,
+  "n_latih": 14053,
+  "n_uji": 2484,
+  "RMSE_log_CV_finalis": 1.7357518605525255,
+  "waktu": "2026-12-23 15:55:51",
+  "set_uji_dibaca": true
+}

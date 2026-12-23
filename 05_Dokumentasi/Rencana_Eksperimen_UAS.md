@@ -1,6 +1,6 @@
 # Rencana Eksperimen dan Revisi Laporan UAS — Kelompok Apel
 
-Disusun 23 Desember 2026. Status: **disetujui dan dikunci 23 Desember 2026; saat itu eksperimen belum dijalankan.** Tahap 2–10 dan 12 selesai pada 23 Desember 2026; set uji (tahap 11) belum dibuka. Konfigurasi terkunci: `03_Analisis_UAS/Stage_3_Eksperimen_Fitur/konfigurasi_eksperimen.json`. Tidak ada model yang dilatih untuk dokumen ini.
+Disusun 23 Desember 2026. Status: **disetujui dan dikunci 23 Desember 2026; saat itu eksperimen belum dijalankan.** Tahap 2–12 selesai pada 23 Desember 2026; set uji (tahap 11) dibuka satu kali pada tanggal yang sama. Konfigurasi terkunci: `03_Analisis_UAS/Stage_3_Eksperimen_Fitur/konfigurasi_eksperimen.json`. Tidak ada model yang dilatih untuk dokumen ini.
 
 **Label bukti**
 - **[Bukti]**: angka atau kode yang tersimpan di proyek.
@@ -360,7 +360,7 @@ Mengubah ambang, paket FE, unit, ruang tuning, atau seed. Penyimpangan karena ke
 **Cadangan yang ditetapkan sekarang:** bila proyeksi melewati 3 jam, C, K1-S, dan D pada LightGBM hanya memakai seed 42. Semua perbandingan yang melibatkan ketiganya lalu memakai 5 fold: `SE = s × sqrt(1/5 + 1/4)`, t = 2,132 (df = 4).
 
 **File yang diusulkan:**
-- `04_Laporan_UAS/Notebook_Eksperimen_Milestone3.ipynb`
+- `04_Laporan_UAS/Notebook_Milestone3_Apel.ipynb` (Bagian E; semula notebook terpisah)
 - `03_Analisis_UAS/Stage_3_Eksperimen_Fitur/`: `skor_per_fold.csv`, `ringkasan_konfigurasi.csv`, `uji_berpasangan.csv`, `unit_terpilih_per_fold.csv`, `prediksi_oof.csv`, `hasil_tuning.csv`, `konfigurasi_eksperimen.json`, `gambar/`
 - `requirements.txt`
 
@@ -436,7 +436,7 @@ Nomor 1–3 dapat mengubah cakupan. Nomor 4–7 tidak menghalangi eksperimen.
 ## K. Checklist persetujuan
 
 - [x] **K-1** Enam konfigurasi (A, K1, B, C, K1-S, D) dan dua model.
-- [x] **K-2** Set uji: dibuka sekali **hanya jika** dosen memastikan ini laporan akhir. Bila masih ada tahap berikutnya, tetap ditutup. *(Syaratnya disetujui; jawaban dosen belum ada, jadi set uji masih tertutup.)*
+- [x] **K-2** Set uji: dibuka sekali **hanya jika** dosen memastikan ini laporan akhir. Bila masih ada tahap berikutnya, tetap ditutup. *(Syaratnya disetujui saat rencana dikunci. Pada 23 Desember 2026 set uji dibuka atas keputusan kelompok; konfirmasi dosen tidak tercatat di dokumen ini.)*
 - [x] **K-3** Paket FE-2 sampai FE-6 sesuai D.3; FE-1 hanya sensitivitas.
 - [x] **K-4** Aturan baru: 0,010 untuk keputusan dan 0,005 kumulatif untuk seleksi.
 - [x] **K-5** Tiga seed (42, 43, 44) untuk semua perbandingan, beserta cadangan LightGBM.

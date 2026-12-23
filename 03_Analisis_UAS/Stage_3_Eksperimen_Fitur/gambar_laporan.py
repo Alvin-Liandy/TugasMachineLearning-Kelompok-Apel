@@ -27,7 +27,7 @@ L = [(BIRU, "Data mentah TMDB", "1.515.061 baris, 24 kolom"),
      (ORANYE, "Pilih fitur per model, lalu tuning LightGBM (Bab 10)", "Selisih RMSE_log berpasangan pada fold yang sama"),
      (ORANYE, "Uji sensitivitas dan penetapan finalis (Bab 9–10)", "Finalis: LightGBM, K1 tanpa runtime_hilang, RMSE_log CV 1,7358"),
      (ORANYE, "Konfirmasi di set validasi, satu kali (Bab 10)", "RMSE_log 1,7206 dibandingkan dengan acuan 1,8500"),
-     (ABU, "Set uji: belum dibuka", "Hanya untuk evaluasi akhir")]
+     (ORANYE, "Evaluasi akhir di set uji, satu kali (Bab 10)", "RMSE_log 1,6756 dibandingkan dengan acuan 1,8304")]
 y = 126
 for i, b in enumerate(L):
     if b is None:
@@ -39,7 +39,7 @@ for i, b in enumerate(L):
         h = 11.2 if "\n" in b[2] else 8.6; y0 = y - h; kotak(ax, 8, y0, 84, h, b[2], b[0], judul=b[1], gaya="--" if b[0] is ABU else "-")
     if i < len(L) - 1: panah(ax, (50, y0), (50, y0 - 3.6))
     y = y0 - 3.6
-for x, c, t in [(8, BIRU, "Dikerjakan pada UTS"), (40, ORANYE, "Baru pada UAS"), (67, ABU, "Belum dikerjakan")]: kotak(ax, x, y - 1.4, 4, 2.6, "", c); ax.text(x + 5.2, y - .1, t, va="center", fontsize=8.5)
+for x, c, t in [(8, BIRU, "Dikerjakan pada UTS"), (40, ORANYE, "Baru pada UAS")]: kotak(ax, x, y - 1.4, 4, 2.6, "", c); ax.text(x + 5.2, y - .1, t, va="center", fontsize=8.5)
 simpan(f, "L1_1_alur.png")
 
 # 6.1 prosedur seleksi
@@ -52,14 +52,14 @@ simpan(f, "L6_1_seleksi.png")
 
 # 7.1 data dan fold
 f, ax = kanvas(6.8, 4.3, 100, 63)
-kotak(ax, 0, 53, 69, 8, "Data latih: 11.573 film", BIRU, 9); kotak(ax, 70.5, 53, 14, 8, "Validasi\n2.480", ORANYE, 8.5); kotak(ax, 86, 53, 14, 8, "Uji\n2.484", ABU, 8.5, gaya="--")
+kotak(ax, 0, 53, 69, 8, "Data latih: 11.573 film", BIRU, 9); kotak(ax, 70.5, 53, 14, 8, "Validasi\n2.480", ORANYE, 8.5); kotak(ax, 86, 53, 14, 8, "Uji\n2.484", ORANYE, 8.5)
 panah(ax, (34, 53), (34, 48.5)); ax.text(36, 50.6, "5 fold × 3 seed (42, 43, 44) = 15 skor", fontsize=8.5, va="center")
 for r in range(5):
     ax.text(0, 44.7 - r * 5, f"Fold {r + 1}", fontsize=8.5, va="center")
     for c in range(5): kotak(ax, 9 + c * 12, 42.6 - r * 5, 11.4, 4.2, "nilai" if c == r else "latih", ORANYE if c == r else BIRU, 8)
 panah(ax, (34, 22.2), (34, 17.8)); ax.text(36, 20, "di dalam bagian latih setiap fold luar", fontsize=8.5, va="center")
 kotak(ax, 0, 8, 69, 9.4, "Imputasi, kosakata, frekuensi, titik engsel, dan\nbatas klip dipelajari di sini. Seleksi dan tuning: 3 fold dalam", ABU, 8.5)
-panah(ax, (77.5, 53), (77.5, 40)); ax.text(77.5, 39, "Dibuka satu kali\nuntuk finalis", ha="center", va="top", fontsize=8.5); panah(ax, (93, 53), (93, 40)); ax.text(93, 39, "Belum\ndibuka", ha="center", va="top", fontsize=8.5)
+panah(ax, (77.5, 53), (77.5, 40)); ax.text(77.5, 39, "Dibuka satu kali\nuntuk finalis", ha="center", va="top", fontsize=8.5); panah(ax, (93, 53), (93, 40)); ax.text(93, 39, "Dibuka satu\nkali, terakhir", ha="center", va="top", fontsize=8.5)
 simpan(f, "L7_1_fold.png")
 
 # 8.1 enam konfigurasi

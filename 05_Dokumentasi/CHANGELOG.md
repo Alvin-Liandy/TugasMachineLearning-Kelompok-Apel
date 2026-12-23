@@ -18,3 +18,7 @@
 - Laporan Bab 5–12 ditulis (PDF `ver2`), lalu diperbaiki setelah pemeriksaan (PDF `ver3`).
 - `Notebook_Eksperimen_Milestone3.ipynb` kini melatih ulang semua konfigurasi dan tuning, dan menampilkan uji leakage serta skor per fold.
 - `Notebook_Milestone3_Apel.ipynb` dijalankan ulang dari awal; outputnya sama dengan sebelumnya.
+- Project ID ditambahkan. Laporan DOCX memuat Bab 7.8 dan Lampiran D (alasan setiap keputusan dan perbandingan alternatifnya), dengan bukti dari `cek_keputusan.py`. Disimpan sebagai `ver4` (DOCX dan PDF). DOCX `ver1` sampai `ver3` juga dilengkapi.
+- `Notebook_Eksperimen_Milestone3.ipynb` digabung ke `Notebook_Milestone3_Apel.ipynb` sebagai Bagian E1–E8. Rujukan di laporan DOCX disesuaikan.
+- Set uji dibuka satu kali (`tahap11_uji.py`): RMSE_log model akhir 1,6756, K1 + Linear Regression 1,8304, baseline rata-rata 3,0474. Hasilnya ada di Bab 10.4 laporan dan Bagian E9 notebook.
+- Versi laporan di `04_Laporan_UAS/` disusun ulang: `ver1` = laporan UTS Rebuild, `ver2` = progres Bab 1–4 (semula `ver1`), `ver3` = laporan akhir (semula `ver4`). Nomor versi pada catatan di atas memakai penomoran lama; PDF lama tetap ada di riwayat Git.
