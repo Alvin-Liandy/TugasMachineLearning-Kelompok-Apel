@@ -1,0 +1,24 @@
+{
+  "L4_param": {
+    "colsample_bytree": 0.44442679104045424,
+    "learning_rate": 0.029266761285490727,
+    "min_child_samples": 10,
+    "n_estimators": 500,
+    "num_leaves": 31,
+    "reg_lambda": 2.512779099948728,
+    "subsample": 0.7797802696552814,
+    "subsample_freq": 1
+  },
+  "L5": {
+    "n_film": 10990,
+    "finalis": 1.5759531471827735,
+    "LR_K1": 1.6935230856733527,
+    "n_skor": 15,
+    "selisih": -0.11756993849057944,
+    "sd_selisih": 0.009909196950407288,
+    "batas_atas95": -0.10775022104316204,
+    "n_lebih_baik": 15,
+    "lebih_baik": true,
+    "setara": true
+  }
+}

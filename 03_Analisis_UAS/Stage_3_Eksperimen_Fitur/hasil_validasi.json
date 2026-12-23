@@ -1,0 +1,32 @@
+{
+  "finalis": {
+    "n_unit": 13,
+    "n_kolom": 280,
+    "RMSE_log_latih": 1.4827772875717937,
+    "RMSE_log": 1.7205750174655265,
+    "MAE_log": 1.3014469567191378,
+    "R2_log": 0.6847222700761993,
+    "MedAE_USD": 3176817.360370461,
+    "n_prediksi_di_atas_maks": 0
+  },
+  "LR_K1": {
+    "n_unit": 14,
+    "n_kolom": 281,
+    "RMSE_log_latih": 1.8174106765674192,
+    "RMSE_log": 1.8500001638825507,
+    "MAE_log": 1.4266121585609084,
+    "R2_log": 0.6355066550891384,
+    "MedAE_USD": 3651033.0462992173,
+    "n_prediksi_di_atas_maks": 1
+  },
+  "selisih_RMSE_log": -0.12942514641702418,
+  "bootstrap95": [
+    -0.1592045053354569,
+    -0.10057275692387299
+  ],
+  "ambang": 1.85,
+  "terkonfirmasi": true,
+  "RMSE_log_CV_finalis": 1.7357518605525255,
+  "waktu": "2026-12-23 12:39:25",
+  "set_uji_dibaca": false
+}

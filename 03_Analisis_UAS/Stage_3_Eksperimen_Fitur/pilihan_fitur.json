@@ -1,0 +1,17 @@
+{
+  "LR": {
+    "terendah": "B",
+    "setara": [
+      "B"
+    ],
+    "terpilih": "B"
+  },
+  "LightGBM": {
+    "terendah": "B",
+    "setara": [
+      "K1",
+      "B"
+    ],
+    "terpilih": "K1"
+  }
+}

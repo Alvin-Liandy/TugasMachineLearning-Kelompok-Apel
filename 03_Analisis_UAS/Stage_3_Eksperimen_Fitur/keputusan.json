@@ -1,0 +1,94 @@
+{
+  "fitur": {
+    "LR": {
+      "terendah": "B",
+      "setara": [
+        "B"
+      ],
+      "terpilih": "B"
+    },
+    "LightGBM": {
+      "terendah": "B",
+      "setara": [
+        "K1",
+        "B"
+      ],
+      "terpilih": "K1"
+    }
+  },
+  "tuning_vs_tetap": {
+    "n_skor": 15,
+    "selisih": -0.019663762796748894,
+    "sd_selisih": 0.004628865934775563,
+    "batas_atas95": -0.015076695266558832,
+    "n_lebih_baik": 15,
+    "lebih_baik": true,
+    "setara": true
+  },
+  "LightGBM_vs_LR": {
+    "n_skor": 15,
+    "selisih": -0.11654856641129382,
+    "sd_selisih": 0.012397849874556471,
+    "batas_atas95": -0.10426266843863924,
+    "n_lebih_baik": 15,
+    "lebih_baik": true,
+    "setara": true
+  },
+  "finalis_vs_K1_LR": {
+    "n_skor": 15,
+    "selisih": -0.13999451305028657,
+    "sd_selisih": 0.01468156523498692,
+    "batas_atas95": -0.12544552154119437,
+    "n_lebih_baik": 15,
+    "lebih_baik": true,
+    "setara": true
+  },
+  "finalis": {
+    "model": "LightGBM-tuned",
+    "konfigurasi": "K1"
+  },
+  "L1": {
+    "runtime_hilang_dibuang": true,
+    "selisih": 0.005071792386264,
+    "batas_atas95": 0.0097104699256359
+  },
+  "finalis_terkunci": {
+    "model": "LightGBM",
+    "unit": [
+      "log_budget",
+      "runtime_bersih",
+      "tahun_rilis",
+      "bulan_rilis",
+      "adult",
+      "genres",
+      "original_language",
+      "production_countries",
+      "production_companies",
+      "budget_hilang",
+      "perusahaan_n_token",
+      "perusahaan_log_frek_maks",
+      "perusahaan_log_frek_rata2"
+    ],
+    "n_kolom_seluruh_latih": 280,
+    "hyperparameter": {
+      "n_estimators": 500,
+      "learning_rate": 0.029266761285490727,
+      "num_leaves": 31,
+      "min_child_samples": 10,
+      "random_state": 42,
+      "deterministic": true,
+      "force_row_wise": true,
+      "n_jobs": 8,
+      "verbosity": -1,
+      "colsample_bytree": 0.44442679104045424,
+      "reg_lambda": 2.512779099948728,
+      "subsample": 0.7797802696552814,
+      "subsample_freq": 1
+    },
+    "indeks_kandidat": 13,
+    "RMSE_log_CV": 1.7357518605525255,
+    "SD": 0.0328225899953971,
+    "set_validasi_dibaca": false,
+    "set_uji_dibaca": false
+  }
+}
