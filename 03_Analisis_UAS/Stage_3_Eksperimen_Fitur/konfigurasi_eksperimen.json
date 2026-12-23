@@ -1,0 +1,239 @@
+{
+  "status": "DIKUNCI sebelum eksperimen",
+  "tanggal_kunci": "2026-12-23",
+  "rencana": "05_Dokumentasi/Rencana_Eksperimen_UAS.md",
+  "data": {
+    "D8": "02_Dataset/Dataset_Preprocessing/D8_data_siap_bab5.csv",
+    "md5_D8": "462a58f064d11aec6a2d1d8d13000013",
+    "md5_D5": "3c07d8de769a031bc4acf73479cc8a39",
+    "n": {
+      "train": 11573,
+      "val": 2480,
+      "test": 2484
+    },
+    "target": "log1p(revenue)"
+  },
+  "cv": {
+    "fungsi": "fold_berstrata_berkelompok (salinan persis UTS Rebuild E.1b)",
+    "n_fold": 5,
+    "n_strata": 10,
+    "grup": "imdb_id",
+    "seed": [
+      42,
+      43,
+      44
+    ],
+    "sidik_fold_seed42": "1bac0656a35788e9c66a1ea2e914bf49",
+    "fold_dalam": {
+      "n_fold": 3,
+      "seed": "sama dengan seed luar"
+    }
+  },
+  "konfigurasi": {
+    "A": {
+      "unit": [
+        "log_budget",
+        "runtime_bersih",
+        "tahun_rilis",
+        "bulan_rilis",
+        "adult",
+        "genres",
+        "original_language",
+        "production_countries",
+        "production_companies"
+      ],
+      "seleksi": false
+    },
+    "K1": {
+      "unit": [
+        "log_budget",
+        "runtime_bersih",
+        "tahun_rilis",
+        "bulan_rilis",
+        "adult",
+        "genres",
+        "original_language",
+        "production_countries",
+        "production_companies",
+        "budget_hilang",
+        "runtime_hilang",
+        "perusahaan_n_token",
+        "perusahaan_log_frek_maks",
+        "perusahaan_log_frek_rata2"
+      ],
+      "seleksi": false
+    },
+    "B": {
+      "unit": [
+        "log_budget",
+        "runtime_bersih",
+        "tahun_rilis",
+        "bulan_rilis",
+        "adult",
+        "genres",
+        "original_language",
+        "production_countries",
+        "production_companies",
+        "budget_hilang",
+        "runtime_hilang",
+        "perusahaan_n_token",
+        "perusahaan_log_frek_maks",
+        "perusahaan_log_frek_rata2",
+        "budget_engsel",
+        "tahun_engsel",
+        "hari_rilis",
+        "interaksi_budget_tahun"
+      ],
+      "runtime": "klip",
+      "seleksi": false
+    },
+    "C": {
+      "dasar": "A",
+      "seleksi": true
+    },
+    "K1-S": {
+      "dasar": "K1",
+      "seleksi": true
+    },
+    "D": {
+      "dasar": "B",
+      "seleksi": true
+    }
+  },
+  "paket_FE": {
+    "FE-2": "one-hot hari rilis; tanggal kosong diisi modus sebelum one-hot",
+    "FE-3": "3 engsel max(0,tahun-k), k=P25,P50,P75",
+    "FE-4": "3 engsel max(0,log_budget-k), k=P25,P50,P75 dari budget terisi",
+    "FE-5": "runtime diklip P1-P99, menggantikan runtime_bersih",
+    "FE-6": "z(log_budget)*z(tahun); 0 bila budget hilang",
+    "fit": "semua parameter dari data latih fold",
+    "dikeluarkan": {
+      "FE-1": "tanggal_hilang, hanya sensitivitas L2"
+    },
+    "uji_satuan": [
+      "FE-2",
+      "FE-3",
+      "FE-4",
+      "FE-5",
+      "FE-6"
+    ],
+    "uji_satuan_mengubah_isi_B": false
+  },
+  "seleksi": {
+    "filter": {
+      "pasangan": [
+        "perusahaan_log_frek_maks",
+        "perusahaan_log_frek_rata2"
+      ],
+      "spearman_abs_lebih_dari": 0.95,
+      "buang": "perusahaan_log_frek_rata2",
+      "tidak_berlaku_untuk": [
+        "C"
+      ]
+    },
+    "eliminasi": "mundur per unit, urut kenaikan RMSE terkecil, kumulatif; bila ditolak lanjut ke unit berikutnya",
+    "toleransi_kumulatif_vs_set_lengkap": 0.005,
+    "seri": "4 desimal: runtime_hilang dahulu, lalu unit dengan kolom terbanyak",
+    "di_dalam_fold_luar": true,
+    "terpisah_per_model": true
+  },
+  "model": {
+    "LR": "LinearRegression()",
+    "LightGBM_tetap": {
+      "n_estimators": 100,
+      "learning_rate": 0.1,
+      "num_leaves": 31,
+      "min_child_samples": 20,
+      "random_state": 42,
+      "deterministic": true,
+      "force_row_wise": true,
+      "n_jobs": 8
+    },
+    "matriks_fitur": "sama untuk kedua model (terimputasi median/modus)"
+  },
+  "tuning": {
+    "kapan": "setelah fitur LightGBM dipilih",
+    "metode": "ParameterSampler, nested CV",
+    "n_iter": 20,
+    "seed": 42,
+    "ruang": {
+      "n_estimators": [
+        100,
+        200,
+        300,
+        500,
+        800
+      ],
+      "learning_rate": "loguniform(0.01,0.2)",
+      "num_leaves": [
+        7,
+        15,
+        31,
+        63
+      ],
+      "min_child_samples": [
+        10,
+        20,
+        50,
+        100
+      ],
+      "subsample": "uniform(0.6,1.0), subsample_freq=1",
+      "colsample_bytree": "uniform(0.4,1.0)",
+      "reg_lambda": "loguniform(0.001,10)"
+    }
+  },
+  "metrik": {
+    "utama": "RMSE_log",
+    "pendamping": [
+      "MAE_log",
+      "R2_log"
+    ],
+    "interpretasi": [
+      "exp(MAE_log)",
+      "MedAE_USD"
+    ]
+  },
+  "aturan": {
+    "SE": "s*sqrt(1/15+1/4)",
+    "t_satu_sisi_95": 1.761,
+    "aturan1_lebih_baik": "mean<=-0.010 dan batas_atas<0",
+    "aturan2_setara": "batas_atas<+0.010",
+    "batas_praktis": 0.01,
+    "pembanding_dilaporkan": "E.2c"
+  },
+  "urutan_keputusan": [
+    "fitur per model: RMSE terendah, lalu unit paling sedikit di antara yang setara",
+    "tuning dipakai bila aturan 1 vs LightGBM tetap",
+    "LightGBM dipilih bila aturan 1 vs LR terbaik",
+    "finalis vs K1+LR: aturan 1, atau aturan 2 dengan unit lebih sedikit dan model LR; jika tidak K1",
+    "L1: buang runtime_hilang bila setara",
+    "validasi satu kali untuk finalis: terkonfirmasi bila RMSE_log<1.8500",
+    "uji satu kali, bersyarat"
+  ],
+  "sensitivitas": {
+    "L1": "tanpa runtime_hilang (memutuskan)",
+    "L2": "ditambah tanggal_hilang",
+    "L3": "LightGBM NaN bawaan",
+    "L4": "temporal: fit<=2014; nilai 2015-2018 dan >=2019",
+    "L5": "revenue>=10000 USD"
+  },
+  "validasi": {
+    "pemakaian_sebelumnya": [
+      "Rebuild E.3f",
+      "Rebuild E.4f"
+    ],
+    "bootstrap": {
+      "grup": "imdb_id",
+      "ulangan": 2000,
+      "seed": 42
+    }
+  },
+  "set_uji": {
+    "status": "TERTUTUP",
+    "syarat": "dosen memastikan ini laporan akhir"
+  },
+  "cadangan_LightGBM": {
+    "pemicu": "proyeksi waktu seleksi > 3 jam, diukur dengan target diacak",
+    "tindakan": "C, K1-S, D hanya seed 42; SE=s*sqrt(1/5+1/4), t=2.132"
+  }
+}
